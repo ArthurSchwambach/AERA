@@ -21,7 +21,7 @@ export function Configuracoes() {
 
   const handleSave = () => {
     console.log('Configurações salvas:', configuracoes);
-    // Aqui seria a lógica para salvar as configurações
+    // Aqui seria a lógica para salvar as configurações, para o Backend
   };
 
   return (
@@ -201,8 +201,9 @@ export function Configuracoes() {
         </Card>
       </div>
 
-      {/* Integrações */}
-      <Card className="shadow-sm">
+
+{/* Integrações -> Apagadas, não precisamos disso... */}
+    {/* <Card className="shadow-sm">
         <CardHeader>
           <CardTitle className="flex items-center gap-2">
             <Zap className="h-5 w-5" />
@@ -245,7 +246,8 @@ export function Configuracoes() {
             </div>
           </div>
         </CardContent>
-      </Card>
+      </Card>*/}
+      
 
       {/* Informações do Sistema */}
       <Card className="shadow-sm">
